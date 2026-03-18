@@ -1,0 +1,59 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  background: white;
+  padding: var(--space-6);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+@media (min-width: 768px) {
+  .grid2 {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-4);
+  }
+}
+
+.submitButton {
+  width: 100%;
+  margin-top: var(--space-2);
+}
+
+.successMessage {
+  padding: var(--space-8);
+  background-color: var(--color-teal-light);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  border: 1px solid var(--color-teal);
+}
+
+.successMessage h3 {
+  color: var(--color-teal);
+  margin-bottom: var(--space-2);
+  font-size: 24px;
+}
+
+.successMessage p {
+  color: var(--color-dark);
+  margin-bottom: var(--space-6);
+}
+
+.errorMessage {
+  color: #ef4444;
+  font-size: 14px;
+  background-color: #fee2e2;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.resetButton {
+  margin-top: var(--space-4);
+}

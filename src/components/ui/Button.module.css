@@ -1,0 +1,106 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  font-family: var(--font-inter), sans-serif;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+  position: relative;
+  overflow: hidden;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Variants */
+.variant-primary {
+  background-color: var(--color-teal);
+  color: white;
+  box-shadow: var(--shadow-sm);
+}
+.variant-primary:hover:not(:disabled) {
+  background-color: #008ebf; /* Darker teal */
+  box-shadow: var(--shadow-md);
+}
+
+.variant-secondary {
+  background-color: var(--color-orange);
+  color: white;
+  box-shadow: var(--shadow-sm);
+}
+.variant-secondary:hover:not(:disabled) {
+  background-color: #d14a1e; /* Darker orange */
+  box-shadow: var(--shadow-md);
+}
+
+.variant-outline {
+  background-color: transparent;
+  color: var(--color-dark);
+  border-color: var(--color-gray-light);
+}
+.variant-outline:hover:not(:disabled) {
+  background-color: var(--color-bg-alt);
+  border-color: var(--color-gray);
+}
+
+.variant-ghost {
+  background-color: transparent;
+  color: var(--color-dark);
+}
+.variant-ghost:hover:not(:disabled) {
+  background-color: var(--color-bg-alt);
+}
+
+/* Sizes */
+.size-sm {
+  padding: var(--space-1) var(--space-2);
+  font-size: 14px;
+}
+.size-md {
+  padding: var(--space-1) var(--space-3);
+  font-size: 16px;
+  min-height: 44px;
+}
+.size-lg {
+  padding: var(--space-2) var(--space-4);
+  font-size: 18px;
+  min-height: 56px;
+}
+
+/* Loading State */
+.loading .content {
+  visibility: hidden;
+}
+
+.spinnerWrapper {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%;
+  border-top-color: currentColor;
+  animation: spin 0.8s linear infinite;
+}
+
+.variant-outline .spinner,
+.variant-ghost .spinner {
+  border-color: rgba(0, 0, 0, 0.1);
+  border-top-color: currentColor;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
